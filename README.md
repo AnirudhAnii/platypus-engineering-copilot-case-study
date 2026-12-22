@@ -12,13 +12,9 @@
 
 ## 🎬 Project showcase
 
-![Animated Platypus Engineering Copilot showcase](Platypus_Showcase_Preview.gif)
+https://github.com/user-attachments/assets/7098b5a3-6179-460e-9323-ed3b9920b0f1
 
-The full 65-second showcase plays above as an animated preview.
-
-[Download the full-resolution video (MP4, 2.78 MB)](https://github.com/AnirudhAnii/platypus-engineering-copilot-case-study/raw/refs/heads/main/Platypus_Engineering_Copilot_Showcase.mp4) · [View the cover image](Platypus_Showcase_Cover.png)
-
-The showcase uses illustrative diagrams and example interactions rather than footage of the original application.
+The 65-second showcase uses illustrative diagrams and example interactions rather than footage of the original application.
 
 ## 🎯 Context
 
